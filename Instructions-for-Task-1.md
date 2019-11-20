@@ -1,6 +1,5 @@
 
 1. Open Google Chrome browser(Install it from [here](https://support.google.com/chrome/answer/95346?co=GENIE.Platform%3DDesktop&hl=en) if you don't have it already.).
-
 2. Create a new repository on [Github](https://github.com/) by logging in to your account. There is a green "New" button which can be used to create a new repository and then choose the name of the repository.
 3. Choose the privacy settings, for this task you can keep it as public as we are not doing anything confidential.
 4. Tick the checkbox on "Initialize the repository with a README" as this will create a readme file for you which can be edited later. Finally, click on "Create repository".
