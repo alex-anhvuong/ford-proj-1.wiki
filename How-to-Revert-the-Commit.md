@@ -11,6 +11,8 @@ Step 2: Use `git log` command to view the total commits. Use the list to **selec
 
 Step 3: Use `git reset --hard [commit_id]`. This will revert you to the desired commit which you prefer. 
 
+
+
 Step 4: Use `git push -f -u origin [branch name]` for making the commit change in the git hub server.
 
 That's it you can verify the git hub repository for the changes.
