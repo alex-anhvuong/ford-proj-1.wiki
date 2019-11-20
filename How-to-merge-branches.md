@@ -1,6 +1,6 @@
-In fact, the "merge" action is actually making "pull requests".
+In fact, the **Merge** action is actually making **Pull Requests**.
 
-This tutorial will show you how to make a pull request, in order to update the changes from one of the branches to your master branch.
+This tutorial will show you how to make a pull request, in order to update the changes from one of the branches to your `master` branch.
 
 1. First, navigate to the branch that you made changes in (e.g. "second-branch").
 
