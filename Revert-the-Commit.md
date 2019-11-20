@@ -1,5 +1,5 @@
 # Revert Commit in git bash
->Note: You must have done a commit for reverting it.
+>Note: You must have done a commit before reverting it.
 
 Step 1: Use `git checkout <branch name>` to shift to current branch where you need to revert. 
 
@@ -10,5 +10,6 @@ Step 2: Use `git log` command to view the commits. This is used to **select the 
 Step 3: Use `git reset --hard [commit_id]`. This will revert you to the desired commit which you prefer.
 
 Step 4: Use `git push -f -u origin [branch name]` for making the commit change in the git hub server.
+
 
 
