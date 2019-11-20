@@ -1,5 +1,5 @@
 # Revert Commit in git bash
->Note: You must have done a commit before reverting it.
+>Note: You must have done more commit before reverting it.
 
 Step 1: Use `git checkout <branch name>` to shift to current branch where you need to revert. 
 
