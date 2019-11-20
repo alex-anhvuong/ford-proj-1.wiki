@@ -11,7 +11,8 @@ Step 2: Use `git log` command to view the total commits. Use the list to **selec
 
 Step 3: Use `git reset --hard [commit_id]`. This will revert you to the desired commit which you prefer. 
 
-
+Given image shows the commit id.
+![commitid](https://user-images.githubusercontent.com/48540014/69212104-671a0a00-0bb4-11ea-884b-f3c81a33713e.PNG)
 
 Step 4: Use `git push -f -u origin [branch name]` for making the commit change in the git hub server.
 
