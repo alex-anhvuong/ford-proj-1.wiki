@@ -1,4 +1,4 @@
-[1. Create repository and its branches](https://github.com/alex-anhvuong/ford-proj-1/wiki/Instructions-for-Task-1)
+[1. Creating repository and its branches](https://github.com/alex-anhvuong/ford-proj-1/wiki/Instructions-for-Task-1)
 
 [2. Merging branches to your master](https://github.com/alex-anhvuong/ford-proj-1/wiki/How-to-merge-branches)
 
