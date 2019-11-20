@@ -3,7 +3,9 @@
 
 Step 1: Use `git checkout <branch name>` to shift to current branch where you need to revert. 
 
-Step 2: Use `git log` command to view the commits. This is used to **select the id of the commit** which you want to revert.
+Step 2: Use `git log` command to view the total commits. Use the list to **select commit id** which you want to revert.
+
+> For example: you can revert the commit back to the previous commit.
 
 >Note: Give q to come out of the commit list
 
