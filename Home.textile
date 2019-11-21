@@ -1,4 +1,4 @@
-<Html>
+<code><Html>
 <Head>
 <title> How to use git hub </title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -79,4 +79,4 @@ function closeNav() {
 }
 </script>
 </Body>
-</Html>
+</Html></code>
